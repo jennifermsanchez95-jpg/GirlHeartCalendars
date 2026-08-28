@@ -394,41 +394,55 @@ console.log('UPLOAD RESULT:', {
 
         <header style={styles.header}>
   <div>
-  <h1
-  style={{
-    margin: 0,
-    color: '#ff1493',
-    fontFamily: "'Great Vibes', cursive",
-    fontSize: '48px',
-    fontWeight: '400',
-    letterSpacing: '1px',
-    textShadow: '2px 2px 0 #000000',
-  }}
->
-  💎 Course Planner 🐆
-</h1>
+    <h1
+      style={{
+        margin: 0,
+        color: '#ff1493',
+        fontFamily: "'Great Vibes', cursive",
+        fontSize: '48px',
+        fontWeight: '400',
+        letterSpacing: '1px',
+        textShadow: '2px 2px 0 #000000',
+      }}
+    >
+      GirlsHeartCalendars
+    </h1>
 
-<p
-  style={{
-    margin: '4px 0 10px',
-    color: '#ffc1dc',
-    fontFamily: "'Quicksand', sans-serif",
-    fontSize: '14px',
-    fontWeight: '600',
-    letterSpacing: '0.5px',
-  }}
->
-  {session.user.email}
-</p>
-          </div>
+    <h2
+      style={{
+        margin: '2px 0 0',
+        color: '#ff1493',
+        fontFamily: "'Quicksand', sans-serif",
+        fontSize: '22px',
+        fontWeight: '800',
+        letterSpacing: '0.5px',
+        textShadow: '1px 1px 0 #ffc1dc',
+      }}
+    >
+      Course Planner
+    </h2>
 
-          <button
-            onClick={handleLogout}
-            style={styles.logoutButton}
-          >
-            Log Out
-          </button>
-        </header>
+    <p
+      style={{
+        margin: '4px 0 10px',
+        color: '#ffc1dc',
+        fontFamily: "'Quicksand', sans-serif",
+        fontSize: '14px',
+        fontWeight: '600',
+        letterSpacing: '0.5px',
+      }}
+    >
+      {session.user.email}
+    </p>
+  </div>
+
+  <button
+    onClick={handleLogout}
+    style={styles.logoutButton}
+  >
+    Log Out
+  </button>
+</header>
 
         <div style={styles.welcome}>
           <div>
