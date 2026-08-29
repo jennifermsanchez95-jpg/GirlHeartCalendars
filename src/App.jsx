@@ -1241,13 +1241,22 @@ async function deleteAssignment(assignmentId) {
 </h3>
 
           <button
-            
-            style={styles.smallButton}
-          >
-            {showAssignmentForm
-              ? 'Cancel'
-              : '+ Add Assignment'}
-          </button>
+  type="button"
+  onClick={() => {
+    setShowAssignmentForm(!showAssignmentForm)
+    setEditingAssignment(null)
+    setTitle('')
+    setDescription('')
+    setType('Assignment')
+    setDueDate('')
+    setDueTime('')
+  }}
+  style={styles.smallButton}
+>
+  {showAssignmentForm
+    ? 'Cancel'
+    : '+ Add Assignment'}
+</button>
 
         </div>
 
