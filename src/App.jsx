@@ -697,20 +697,6 @@ console.log('UPLOAD RESULT:', {
           >
             <strong>{day.day}</strong>
 
-<button
-  type="button"
-  onClick={() => alert('OUTSIDE ASSIGNMENT TEST')}
-  style={{
-    background: 'red',
-    color: 'white',
-    padding: '20px',
-    fontSize: '20px',
-    position: 'relative',
-    zIndex: 99999,
-  }}
->
-  TEST BUTTON
-</button>
             {dayAssignments.map((assignment) => (
               <div
                 key={assignment.id}
